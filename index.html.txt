@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>S. Prithisha Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>S. Prithisha</h1>
+<nav>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About Me</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#transcripts">Transcripts</a></li>
+<li><a href="#certificates">Certificates</a></li>
+<li><a href="#extracurriculars">Extracurriculars</a></li>
+<li><a href="#sports">Sports</a></li>
+<li><a href="#goals">Goals</a></li>
+</ul>
+</nav>
+</header>
+
+<main>
+<section id="home">
+<h2>Welcome to My Portfolio</h2>
+<p>Hi! I'm S. Prithisha, and this is my personal portfolio website.</p>
+</section>
+
+<section id="about">
+<h2>About Me</h2>
+<p>I am passionate about learning and actively involved in academics and extracurricular activities.</p>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: prithisha@example.com<br>Phone: +91-XXXXXXXXXX</p>
+</section>
+
+<section id="transcripts">
+<h2>Transcripts</h2>
+<p>Academic transcripts will be uploaded here.</p>
+</section>
+
+<section id="certificates">
+<h2>Certificates</h2>
+<p>Collection of my earned certificates in various fields.</p>
+</section>
+
+<section id="extracurriculars">
+<h2>Extracurricular Activities</h2>
+<p>Debate club, drama, art, and more.</p>
+</section>
+
+<section id="sports">
+<h2>Sports</h2>
+<p>Involvement in school and district-level sports competitions.</p>
+</section>
+
+<section id="goals">
+<h2>Goals</h2>
+<p>My aspirations and future objectives.</p>
+</section>
+</main>
+
+<footer>
+<p>&copy; 2025 S. Prithisha. All rights reserved.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
